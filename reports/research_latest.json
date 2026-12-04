@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-03T09:36:51.678866",
+  "timestamp": "2026-12-04T16:31:30.735092",
   "status": "completed",
   "stack_budget": "0 DH",
   "findings": [
@@ -20,21 +20,21 @@
     },
     {
       "source": "GitHub Trending",
-      "title": "elementalsouls/Claude-BugHunter",
-      "description": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
-      "url": "https://github.com/elementalsouls/Claude-BugHunter"
+      "title": "andrewyng/openworker",
+      "description": "No description",
+      "url": "https://github.com/andrewyng/openworker"
     },
     {
       "source": "GitHub Trending",
-      "title": "HKUDS/CLI-Anything",
-      "description": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub: https://clianything.cc/",
-      "url": "https://github.com/HKUDS/CLI-Anything"
+      "title": "ethanplusai/sellbird",
+      "description": "Sellbird (formerly Harvey): the open-source outreach platform that runs on your Claude or ChatGPT plan. Finds companies and decision makers, verifies emails, writes personal cold email, sends it and handles the replies.",
+      "url": "https://github.com/ethanplusai/sellbird"
     },
     {
       "source": "GitHub Trending",
-      "title": "jingyaogong/minimind",
-      "description": "🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours.",
-      "url": "https://github.com/jingyaogong/minimind"
+      "title": "vllm-project/vllm",
+      "description": "A high-throughput and memory-efficient inference and serving engine for LLMs",
+      "url": "https://github.com/vllm-project/vllm"
     }
   ]
 }
