@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-06T16:42:24.581400",
+  "timestamp": "2026-12-07T21:11:15.693501",
   "status": "completed",
   "stack_budget": "0 DH",
   "findings": [
@@ -20,21 +20,21 @@
     },
     {
       "source": "GitHub Trending",
-      "title": "andrewyng/openworker",
-      "description": "No description",
-      "url": "https://github.com/andrewyng/openworker"
+      "title": "RinDig/icm-architect",
+      "description": "Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one",
+      "url": "https://github.com/RinDig/icm-architect"
+    },
+    {
+      "source": "GitHub Trending",
+      "title": "unslothai/unsloth",
+      "description": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
+      "url": "https://github.com/unslothai/unsloth"
     },
     {
       "source": "GitHub Trending",
       "title": "jundot/omlx",
       "description": "LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar",
       "url": "https://github.com/jundot/omlx"
-    },
-    {
-      "source": "GitHub Trending",
-      "title": "debpalash/VoiceStudio",
-      "description": "VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation in 646 languages.",
-      "url": "https://github.com/debpalash/VoiceStudio"
     }
   ]
 }
