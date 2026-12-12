@@ -66,10 +66,10 @@ def generate_nova_factory_plan(findings):
 
 | Scène | Outil Recommandé | Type de Prompt à Saisir | Allocation Crédits |
 | :--- | :--- | :--- | :--- |
-| **0-3s (Hook)** | **Dreamina** | `Cinematic close-up of a surreal glowing AI robot looking at a phone, ultra realistic, 4k` | ~10-20 daily credits |
-| **3-15s (Core 1)** | **Kling AI** | `A person shocked working at a desk, laptop screen showing futuristic AI code, realistic physical movement` | ~10 daily credits |
-| **15-30s (Core 2)** | **Hailuo AI** | `Hyper-realistic slow motion scene of digital technology dissolving into gold particles, photorealistic physics` | Free daily allowance |
-| **30-45s (CTA)** | **Pika** | `Animated 3D subscribe button bouncing with viral comic explosion effect, 9:16 vertical` | Free monthly credits |
+| **0-3s (Hook)** | **Dreamina or alternative** | Generate a vertical hook scene; check the current free quota and commercial-use terms before use. | Verify current limits; do not assume recurring free credits |
+| **3-15s (Core 1)** | **Kling or alternative** | Generate one realistic supporting clip if a free allowance is available. | Verify current limits and watermark rules |
+| **15-30s (Core 2)** | **Hailuo or alternative** | Use only if current free access is available. | Free access may change or be unavailable |
+| **30-45s (CTA)** | **Native editor** | Create a simple end card in CapCut or another editor. | Use tools already available at no cost |
 
 ---
 
@@ -95,7 +95,7 @@ def run_research():
     report_data = {
         "timestamp": datetime.now().isoformat(),
         "status": "completed",
-        "stack_budget": "0 DH",
+        "stack_budget": "No paid service configured; third-party free access is not guaranteed",
         "findings": live_findings
     }
     os.makedirs("reports", exist_ok=True)
