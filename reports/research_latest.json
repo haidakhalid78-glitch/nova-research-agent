@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-15T04:14:50.789709",
+  "timestamp": "2026-12-16T03:19:55.818149",
   "status": "completed",
   "stack_budget": "No paid service configured; third-party free access is not guaranteed",
   "findings": [
@@ -20,21 +20,21 @@
     },
     {
       "source": "GitHub Trending",
-      "title": "openai/skills",
-      "description": "Skills Catalog for Codex",
-      "url": "https://github.com/openai/skills"
-    },
-    {
-      "source": "GitHub Trending",
-      "title": "Alishahryar1/free-claude-code",
-      "description": "Use Claude Code, Codex, Antigravity, VSCode, Pi, and OpenCode (and 6 other harnesses) for free (1.3B+ free tokens) from your terminal, app, IDE, or phone, and now from the browser with native browser sessions (multi-harness + multi-model) like OpenClaw (voice supported + ToS friendly)",
-      "url": "https://github.com/Alishahryar1/free-claude-code"
+      "title": "BitterSecurity/Decepticon",
+      "description": "Autonomous Hacking Agent for Red Team",
+      "url": "https://github.com/BitterSecurity/Decepticon"
     },
     {
       "source": "GitHub Trending",
       "title": "NousResearch/hermes-agent",
       "description": "The agent that grows with you",
       "url": "https://github.com/NousResearch/hermes-agent"
+    },
+    {
+      "source": "GitHub Trending",
+      "title": "shiyu-coder/Kronos",
+      "description": "Kronos: A Foundation Model for the Language of Financial Markets",
+      "url": "https://github.com/shiyu-coder/Kronos"
     }
   ]
 }
