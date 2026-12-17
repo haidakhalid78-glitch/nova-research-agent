@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-16T18:30:57.941119",
+  "timestamp": "2026-12-17T14:45:01.510127",
   "status": "completed",
   "stack_budget": "No paid service configured; third-party free access is not guaranteed",
   "findings": [
@@ -20,21 +20,21 @@
     },
     {
       "source": "GitHub Trending",
+      "title": "google-gemini/gemini-skills",
+      "description": "Skills for the Gemini API, SDK and model/agent interactions",
+      "url": "https://github.com/google-gemini/gemini-skills"
+    },
+    {
+      "source": "GitHub Trending",
+      "title": "commaai/openpilot",
+      "description": "openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars.",
+      "url": "https://github.com/commaai/openpilot"
+    },
+    {
+      "source": "GitHub Trending",
       "title": "BitterSecurity/Decepticon",
       "description": "Autonomous Hacking Agent for Red Team",
       "url": "https://github.com/BitterSecurity/Decepticon"
-    },
-    {
-      "source": "GitHub Trending",
-      "title": "jamwithai/production-agentic-rag-course",
-      "description": "No description",
-      "url": "https://github.com/jamwithai/production-agentic-rag-course"
-    },
-    {
-      "source": "GitHub Trending",
-      "title": "vllm-project/vllm-ascend",
-      "description": "Community maintained hardware plugin for vLLM on Huawei Ascend",
-      "url": "https://github.com/vllm-project/vllm-ascend"
     }
   ]
 }
