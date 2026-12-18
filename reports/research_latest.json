@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-17T14:45:01.510127",
+  "timestamp": "2026-12-18T14:30:24.695517",
   "status": "completed",
   "stack_budget": "No paid service configured; third-party free access is not guaranteed",
   "findings": [
@@ -32,9 +32,9 @@
     },
     {
       "source": "GitHub Trending",
-      "title": "BitterSecurity/Decepticon",
-      "description": "Autonomous Hacking Agent for Red Team",
-      "url": "https://github.com/BitterSecurity/Decepticon"
+      "title": "vllm-project/vllm-ascend",
+      "description": "Community maintained hardware plugin for vLLM on Huawei Ascend",
+      "url": "https://github.com/vllm-project/vllm-ascend"
     }
   ]
 }
