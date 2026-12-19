@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-18T14:30:24.695517",
+  "timestamp": "2026-12-19T13:42:58.526733",
   "status": "completed",
   "stack_budget": "No paid service configured; third-party free access is not guaranteed",
   "findings": [
@@ -20,21 +20,21 @@
     },
     {
       "source": "GitHub Trending",
-      "title": "google-gemini/gemini-skills",
-      "description": "Skills for the Gemini API, SDK and model/agent interactions",
-      "url": "https://github.com/google-gemini/gemini-skills"
+      "title": "google/GNM",
+      "description": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
+      "url": "https://github.com/google/GNM"
+    },
+    {
+      "source": "GitHub Trending",
+      "title": "sickn33/agentic-awesome-skills",
+      "description": "3,823+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
+      "url": "https://github.com/sickn33/agentic-awesome-skills"
     },
     {
       "source": "GitHub Trending",
       "title": "commaai/openpilot",
       "description": "openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars.",
       "url": "https://github.com/commaai/openpilot"
-    },
-    {
-      "source": "GitHub Trending",
-      "title": "vllm-project/vllm-ascend",
-      "description": "Community maintained hardware plugin for vLLM on Huawei Ascend",
-      "url": "https://github.com/vllm-project/vllm-ascend"
     }
   ]
 }
