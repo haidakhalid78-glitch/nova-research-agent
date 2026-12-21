@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-20T13:56:29.590597",
+  "timestamp": "2026-12-21T17:24:15.801771",
   "status": "completed",
   "stack_budget": "No paid service configured; third-party free access is not guaranteed",
   "findings": [
@@ -26,15 +26,15 @@
     },
     {
       "source": "GitHub Trending",
-      "title": "sickn33/agentic-awesome-skills",
-      "description": "3,823+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
-      "url": "https://github.com/sickn33/agentic-awesome-skills"
+      "title": "debpalash/VoiceStudio",
+      "description": "VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation in 646 languages.",
+      "url": "https://github.com/debpalash/VoiceStudio"
     },
     {
       "source": "GitHub Trending",
-      "title": "google-research/harness2",
-      "description": "No description",
-      "url": "https://github.com/google-research/harness2"
+      "title": "HKUDS/Vibe-Trading",
+      "description": "\"Vibe-Trading: Your Personal Trading Agent\"",
+      "url": "https://github.com/HKUDS/Vibe-Trading"
     }
   ]
 }
