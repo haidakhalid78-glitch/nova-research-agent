@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-22T15:25:03.529747",
+  "timestamp": "2026-12-23T15:21:03.782151",
   "status": "completed",
   "stack_budget": "No paid service configured; third-party free access is not guaranteed",
   "findings": [
@@ -32,9 +32,9 @@
     },
     {
       "source": "GitHub Trending",
-      "title": "kalil0321/reverse-api-engineer",
-      "description": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
-      "url": "https://github.com/kalil0321/reverse-api-engineer"
+      "title": "google/skills",
+      "description": "Agent Skills for Google products and technologies",
+      "url": "https://github.com/google/skills"
     }
   ]
 }
