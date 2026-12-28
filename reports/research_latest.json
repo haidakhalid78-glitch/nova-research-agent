@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-27T14:57:06.248678",
+  "timestamp": "2026-12-28T18:19:21.471461",
   "status": "completed",
   "stack_budget": "No paid service configured; third-party free access is not guaranteed",
   "findings": [
@@ -20,21 +20,21 @@
     },
     {
       "source": "GitHub Trending",
-      "title": "Thysrael/Horizon",
-      "description": "📡 Your own AI-powered news radar. Generates daily briefings in English & Chinese. | 用 AI 构建你专属的新闻雷达",
-      "url": "https://github.com/Thysrael/Horizon"
-    },
-    {
-      "source": "GitHub Trending",
       "title": "0x0funky/agent-sprite-forge",
       "description": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
       "url": "https://github.com/0x0funky/agent-sprite-forge"
     },
     {
       "source": "GitHub Trending",
-      "title": "Panniantong/Agent-Reach",
-      "description": "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.",
-      "url": "https://github.com/Panniantong/Agent-Reach"
+      "title": "Thysrael/Horizon",
+      "description": "📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达",
+      "url": "https://github.com/Thysrael/Horizon"
+    },
+    {
+      "source": "GitHub Trending",
+      "title": "BitterSecurity/Decepticon",
+      "description": "Autonomous Hacking Agent for Red Team",
+      "url": "https://github.com/BitterSecurity/Decepticon"
     }
   ]
 }
