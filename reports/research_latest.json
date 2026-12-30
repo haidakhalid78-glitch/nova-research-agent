@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-29T16:05:01.527593",
+  "timestamp": "2026-12-30T15:39:47.853495",
   "status": "completed",
   "stack_budget": "No paid service configured; third-party free access is not guaranteed",
   "findings": [
@@ -26,15 +26,15 @@
     },
     {
       "source": "GitHub Trending",
-      "title": "BitterSecurity/Decepticon",
-      "description": "Autonomous Hacking Agent for Red Team",
-      "url": "https://github.com/BitterSecurity/Decepticon"
+      "title": "OpenBMB/VoxCPM",
+      "description": "VoxCPM2: Tokenizer-Free TTS for Multilingual Speech Generation, Creative Voice Design, and True-to-Life Cloning",
+      "url": "https://github.com/OpenBMB/VoxCPM"
     },
     {
       "source": "GitHub Trending",
-      "title": "Thysrael/Horizon",
-      "description": "📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达",
-      "url": "https://github.com/Thysrael/Horizon"
+      "title": "BitterSecurity/Decepticon",
+      "description": "Autonomous Hacking Agent for Red Team",
+      "url": "https://github.com/BitterSecurity/Decepticon"
     }
   ]
 }
