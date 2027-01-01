@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-31T15:52:51.985795",
+  "timestamp": "2027-01-01T16:13:05.899605",
   "status": "completed",
   "stack_budget": "No paid service configured; third-party free access is not guaranteed",
   "findings": [
@@ -20,21 +20,21 @@
     },
     {
       "source": "GitHub Trending",
-      "title": "0x0funky/agent-sprite-forge",
-      "description": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
-      "url": "https://github.com/0x0funky/agent-sprite-forge"
-    },
-    {
-      "source": "GitHub Trending",
-      "title": "opendatalab/MinerU",
-      "description": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
-      "url": "https://github.com/opendatalab/MinerU"
+      "title": "OpenBMB/MiniCPM-o",
+      "description": "See, listen, and speak while thinking and acting.",
+      "url": "https://github.com/OpenBMB/MiniCPM-o"
     },
     {
       "source": "GitHub Trending",
       "title": "soxoj/maigret",
       "description": "🕵️‍♂️ Collect a dossier on a person by username from 30K websites",
       "url": "https://github.com/soxoj/maigret"
+    },
+    {
+      "source": "GitHub Trending",
+      "title": "unslothai/unsloth",
+      "description": "Run and train LLMs and diffusion models locally. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, Gemma 4, FLUX and more.",
+      "url": "https://github.com/unslothai/unsloth"
     }
   ]
 }

@@ -1,5 +1,5 @@
 # 🎬 NOVA AI Video Factory - Production Plan (0 DH)
-**Date :** 2026-12-31
+**Date :** 2027-01-01
 **Sujet Principal :** Adobe starts roll-out of AI video tools, challenging OpenAI and Meta
 
 ---
