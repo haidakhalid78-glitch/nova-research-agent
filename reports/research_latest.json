@@ -1,5 +1,5 @@
 {
-  "timestamp": "2027-01-01T16:13:05.899605",
+  "timestamp": "2027-01-02T14:57:26.979384",
   "status": "completed",
   "stack_budget": "No paid service configured; third-party free access is not guaranteed",
   "findings": [
@@ -20,21 +20,21 @@
     },
     {
       "source": "GitHub Trending",
-      "title": "OpenBMB/MiniCPM-o",
-      "description": "See, listen, and speak while thinking and acting.",
-      "url": "https://github.com/OpenBMB/MiniCPM-o"
-    },
-    {
-      "source": "GitHub Trending",
       "title": "soxoj/maigret",
       "description": "🕵️‍♂️ Collect a dossier on a person by username from 30K websites",
       "url": "https://github.com/soxoj/maigret"
     },
     {
       "source": "GitHub Trending",
-      "title": "unslothai/unsloth",
-      "description": "Run and train LLMs and diffusion models locally. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, Gemma 4, FLUX and more.",
-      "url": "https://github.com/unslothai/unsloth"
+      "title": "NVIDIA/SkillEvaluator",
+      "description": "Multi-tier framework for evaluating AI agent skills and plugins with quality gates, security scanning, harness compatibility checks, semantic overlap detection, synthetic evaluation dataset generation, and live agent evaluation that measures how skills affect agent behavior. Ships reusable CI templates that bring every check to any repository.",
+      "url": "https://github.com/NVIDIA/SkillEvaluator"
+    },
+    {
+      "source": "GitHub Trending",
+      "title": "stanfordnlp/dspy",
+      "description": "DSPy: The framework for programming—not prompting—language models",
+      "url": "https://github.com/stanfordnlp/dspy"
     }
   ]
 }
